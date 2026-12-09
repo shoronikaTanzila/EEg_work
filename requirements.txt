@@ -1,8 +1,0 @@
-numpy
-pandas
-matplotlib
-scipy
-Pillow>=9.1
-scikit-learn
-joblib
-torch>=2.0
