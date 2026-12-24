@@ -1,0 +1,6 @@
+# Local data (private; attach the Kaggle dataset instead)
+EEG_DATASET/
+# macOS
+.DS_Store
+# Python bytecode
+__pycache__/
